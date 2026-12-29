@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://netcup-g12-toolkit.netcupgutscheine-uptime.workers.dev/sitemap.xml
